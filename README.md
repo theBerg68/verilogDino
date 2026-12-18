@@ -1,4 +1,4 @@
-# verilogPong
+# verilogDino
 A recreation of the Chrome dinosaur game made in System Verilog. Made for the nand land go board fpga. I originally made this in my junior year when I was 16.
 
 # Build
